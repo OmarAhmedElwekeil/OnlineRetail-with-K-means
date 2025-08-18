@@ -13,6 +13,3 @@ The “elbow” point in the graph is a good choice for `k`.
 
 ## 📦 Requirements
 Make sure you have Python 3.8+ and install dependencies:
-
-```bash
-pip install -r requirements.txt
